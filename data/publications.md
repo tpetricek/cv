@@ -6,7 +6,8 @@
   - year: 2026
   - doi: 10.1145/3839502
   - type: selected, 5yeartop
-
+  - impact: Spreadsheets are sometimes referred to as the most widely used programming systems in the world. This paper (published in a Core A conference on programming systems) takes this perspective rigorously and uses concepts from theory of programming languages (dataflow languages, coeffects, functional reactive programming) to extend the core computational model of spreadsheets with support for time, making it possible to express rich computations involving time such as physics simulations, agent-based modelling, financial data analyses, or simple interactive applications.
+  
 * The Choose-Your-Own-Adventure Calculus
   - authors: **Tomas Petricek**, Jan Liam Verter and Mikoláš Fromm
   - venue: Onward! '26: Proceedings of the 2026 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software, pp 111-127
@@ -53,6 +54,10 @@
   - doi: 10.1145/3746059.3747646
   - type: selected, 5yeartop
   - year: 2025
+  - impact: The paper (published in a Core A* human-computer interaction conference) presents a sound theoretically-grounded framework for
+      implementing innovative programming user experiences that have been described in human-computer interaction literature in recent years
+      but are difficult to support in a single system (collaborative editing, schema change control, programming by demonstration, end-user
+      debugging). 
 
 * Schema Evolution in Interactive Programming Systems
   - authors: Jonathan Edwards, **Tomas Petricek**, Tijs van der Storm and Geoffrey Litt
