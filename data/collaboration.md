@@ -3,7 +3,7 @@
 * UC San Diego
   - date: October 2026
   - year: 2026
-  - Two-day visit, focused on document-oriented programming systems
+  - label: Two-day visit, focused on document-oriented programming systems
 
 * University of Cambridge
   - date: April 2026
@@ -112,7 +112,7 @@
 
 # [Invited talks](#invited)
 
-* Computer Lab Wednesday Seminar
+* Wednesday Seminar
   - title: Cultures of Programming
   - date: April 2026
   - year: 2026

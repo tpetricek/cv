@@ -1,0 +1,13 @@
+{% assign first_year = "now" | date: "%Y" | minus: 5 %}
+<ul class="condensed">
+  {% assign invited_by_year = invited | sort:"year" | reverse %}
+  {% for it in invited_by_year %}
+  {% if it.year >= first_year %}
+  <li>
+    <p><strong>{{ it.venue }}</strong>, {{ it.location }} ({{ it.date }}).
+      <em>{{ it.kind }}</em>: {{ it.title }}
+    </p>
+  </li>
+  {% endif %}
+  {% endfor %}
+</ul>

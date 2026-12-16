@@ -47,9 +47,9 @@
 * HaPoC, 2017
 * OBT, 2017
 * TyDe, 2016
-* TFP, 2015, *
+* TFP, 2015
 * ML, 2013
-* ISMM, 2012, *
+* ISMM, 2012
 * CUFP, 2012
 
 ## [Reviewer](#reviewer)
